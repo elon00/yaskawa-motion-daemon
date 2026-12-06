@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms yaskawa_motion_daemon_reentrancy_blocked
+#print axioms yaskawa_motion_daemon_underpaid_rejected
+#print axioms yaskawa_motion_daemon_zero_owner_rejected
+#print axioms yaskawa_motion_daemon_mint_preserves_cap
+#print axioms yaskawa_motion_daemon_mint_conserves_supply_diff
+end LeanVerify
